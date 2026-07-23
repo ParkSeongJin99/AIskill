@@ -1,0 +1,4 @@
+﻿interface:
+  display_name: "Calendar Memo"
+  short_description: "메모식 일정을 추가하고 해당 주 캘린더를 엽니다."
+  default_prompt: "Use $calendar-memo to add this schedule memo to Google Calendar and show that week: 내일 오후 7시 AI 공부 2시간."
